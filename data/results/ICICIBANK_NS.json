@@ -3,23 +3,23 @@
   "name": "ICICI Bank",
   "category": "Stock",
   "sector": "Private Banking",
-  "updated_at": "2026-11-27T16:30:36.107319+05:30",
-  "data_through": "2026-11-27",
+  "updated_at": "2026-11-30T16:30:38.290150+05:30",
+  "data_through": "2026-11-30",
   "regime": "Medium",
-  "entropy": 0.0092,
+  "entropy": 0.0383,
   "stability": "Stable",
   "transition_risk": {
-    "1d": 0.0048,
-    "3d": 0.1607,
-    "5d": 0.0301
+    "1d": 0.005,
+    "3d": 0.1925,
+    "5d": 0.0296
   },
-  "empirical_high_prob": 0.0073,
-  "var_1pct": -0.051373,
-  "var_5pct": -0.035549,
+  "empirical_high_prob": 0.0072,
+  "var_1pct": -0.051369,
+  "var_5pct": -0.035535,
   "return_range": {
-    "q10": -0.026398,
+    "q10": -0.026382,
     "q50": 0.0,
-    "q90": 0.028398
+    "q90": 0.028415
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 2446
     },
     "Medium": {
-      "mean": 0.000662,
-      "std": 0.021946,
-      "skew": 0.172,
-      "kurt": 0.644,
-      "var_1pct": -0.051373,
-      "var_5pct": -0.035549,
-      "q10": -0.026398,
+      "mean": 0.000688,
+      "std": 0.021974,
+      "skew": 0.1756,
+      "kurt": 0.6431,
+      "var_1pct": -0.051369,
+      "var_5pct": -0.035535,
+      "q10": -0.026382,
       "q50": 0.0,
-      "q90": 0.028398,
-      "count": 2207
+      "q90": 0.028415,
+      "count": 2208
     },
     "High": {
       "mean": 0.002585,
@@ -68,7 +68,7 @@
     "Medium": {
       "Low": 0.0186,
       "Medium": 0.9742,
-      "High": 0.0073
+      "High": 0.0072
     },
     "High": {
       "Low": 0.0014,

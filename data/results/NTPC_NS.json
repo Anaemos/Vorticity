@@ -3,23 +3,23 @@
   "name": "NTPC",
   "category": "Stock",
   "sector": "Power & Utilities",
-  "updated_at": "2026-11-27T16:30:49.377320+05:30",
-  "data_through": "2026-11-27",
-  "regime": "Low",
-  "entropy": 0.0251,
-  "stability": "Stable",
+  "updated_at": "2026-11-30T16:30:51.791621+05:30",
+  "data_through": "2026-11-30",
+  "regime": "Medium",
+  "entropy": 0.3712,
+  "stability": "Unstable",
   "transition_risk": {
-    "1d": 0.996,
-    "3d": 0.9935,
-    "5d": 0.9922
+    "1d": 0.0023,
+    "3d": 0.0041,
+    "5d": 0.0219
   },
-  "empirical_high_prob": 0.0007,
-  "var_1pct": -0.028836,
-  "var_5pct": -0.01958,
+  "empirical_high_prob": 0.009,
+  "var_1pct": -0.041465,
+  "var_5pct": -0.027763,
   "return_range": {
-    "q10": -0.015231,
-    "q50": 0.0,
-    "q90": 0.015756
+    "q10": -0.021184,
+    "q50": 0.000235,
+    "q90": 0.024895
   },
   "regime_stats": {
     "Low": {
@@ -35,23 +35,23 @@
       "count": 2786
     },
     "Medium": {
-      "mean": 0.001253,
-      "std": 0.0184,
-      "skew": 0.1962,
-      "kurt": 0.6495,
-      "var_1pct": -0.041469,
-      "var_5pct": -0.027764,
-      "q10": -0.021188,
-      "q50": 0.000219,
-      "q90": 0.024821,
-      "count": 1887
+      "mean": 0.001278,
+      "std": 0.018428,
+      "skew": 0.2002,
+      "kurt": 0.6482,
+      "var_1pct": -0.041465,
+      "var_5pct": -0.027763,
+      "q10": -0.021184,
+      "q50": 0.000235,
+      "q90": 0.024895,
+      "count": 1888
     },
     "High": {
       "mean": 0.000757,
       "std": 0.031659,
       "skew": -0.1673,
       "kurt": 2.3045,
-      "var_1pct": -0.084069,
+      "var_1pct": -0.084068,
       "var_5pct": -0.050611,
       "q10": -0.036864,
       "q50": 0.000832,
@@ -61,8 +61,8 @@
   },
   "transition_matrix": {
     "Low": {
-      "Low": 0.9792,
-      "Medium": 0.0201,
+      "Low": 0.9788,
+      "Medium": 0.0205,
       "High": 0.0007
     },
     "Medium": {
