@@ -3,23 +3,23 @@
   "name": "NTPC",
   "category": "Stock",
   "sector": "Power & Utilities",
-  "updated_at": "2026-11-30T16:30:51.791621+05:30",
-  "data_through": "2026-11-30",
+  "updated_at": "2026-12-02T18:14:34.915477+05:30",
+  "data_through": "2026-12-02",
   "regime": "Medium",
-  "entropy": 0.3712,
-  "stability": "Unstable",
+  "entropy": 0.0318,
+  "stability": "Stable",
   "transition_risk": {
-    "1d": 0.0023,
+    "1d": 0.0024,
     "3d": 0.0041,
-    "5d": 0.0219
+    "5d": 0.0215
   },
   "empirical_high_prob": 0.009,
-  "var_1pct": -0.041465,
-  "var_5pct": -0.027763,
+  "var_1pct": -0.041455,
+  "var_5pct": -0.027761,
   "return_range": {
-    "q10": -0.021184,
-    "q50": 0.000235,
-    "q90": 0.024895
+    "q10": -0.021218,
+    "q50": 0.00011,
+    "q90": 0.024856
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 2786
     },
     "Medium": {
-      "mean": 0.001278,
+      "mean": 0.00126,
       "std": 0.018428,
-      "skew": 0.2002,
-      "kurt": 0.6482,
-      "var_1pct": -0.041465,
-      "var_5pct": -0.027763,
-      "q10": -0.021184,
-      "q50": 0.000235,
-      "q90": 0.024895,
-      "count": 1888
+      "skew": 0.2015,
+      "kurt": 0.6467,
+      "var_1pct": -0.041455,
+      "var_5pct": -0.027761,
+      "q10": -0.021218,
+      "q50": 0.00011,
+      "q90": 0.024856,
+      "count": 1890
     },
     "High": {
       "mean": 0.000757,
@@ -66,8 +66,8 @@
       "High": 0.0007
     },
     "Medium": {
-      "Low": 0.0297,
-      "Medium": 0.9613,
+      "Low": 0.0296,
+      "Medium": 0.9614,
       "High": 0.009
     },
     "High": {

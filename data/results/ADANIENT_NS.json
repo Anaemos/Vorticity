@@ -3,36 +3,36 @@
   "name": "Adani Enterprises",
   "category": "Stock",
   "sector": "Conglomerate",
-  "updated_at": "2026-11-30T16:30:50.540144+05:30",
-  "data_through": "2026-11-30",
+  "updated_at": "2026-12-02T18:14:34.266109+05:30",
+  "data_through": "2026-12-02",
   "regime": "Low",
-  "entropy": 0.0022,
+  "entropy": 0.002,
   "stability": "Stable",
   "transition_risk": {
     "1d": 0.9899,
     "3d": 0.9877,
-    "5d": 0.9907
+    "5d": 0.9908
   },
   "empirical_high_prob": 0.0057,
-  "var_1pct": -0.042157,
-  "var_5pct": -0.027959,
+  "var_1pct": -0.042128,
+  "var_5pct": -0.027958,
   "return_range": {
     "q10": -0.02036,
-    "q50": 0.00039,
-    "q90": 0.023253
+    "q50": 0.00038,
+    "q90": 0.023243
   },
   "regime_stats": {
     "Low": {
-      "mean": 0.001352,
-      "std": 0.018268,
-      "skew": 0.2469,
-      "kurt": 1.2485,
-      "var_1pct": -0.042157,
-      "var_5pct": -0.027959,
+      "mean": 0.001345,
+      "std": 0.018261,
+      "skew": 0.248,
+      "kurt": 1.2517,
+      "var_1pct": -0.042128,
+      "var_5pct": -0.027958,
       "q10": -0.02036,
-      "q50": 0.00039,
-      "q90": 0.023253,
-      "count": 2098
+      "q50": 0.00038,
+      "q90": 0.023243,
+      "count": 2100
     },
     "Medium": {
       "mean": 0.001536,

@@ -3,23 +3,23 @@
   "name": "Maruti Suzuki",
   "category": "Stock",
   "sector": "Auto",
-  "updated_at": "2026-11-30T16:30:48.863668+05:30",
-  "data_through": "2026-11-30",
+  "updated_at": "2026-12-02T18:14:33.084274+05:30",
+  "data_through": "2026-12-02",
   "regime": "Medium",
-  "entropy": 0.2183,
+  "entropy": 0.4629,
   "stability": "Unstable",
   "transition_risk": {
-    "1d": 0.9986,
+    "1d": 0.999,
     "3d": 0.9963,
-    "5d": 0.9816
+    "5d": 0.9814
   },
   "empirical_high_prob": 0.0117,
-  "var_1pct": -0.044409,
-  "var_5pct": -0.029482,
+  "var_1pct": -0.044399,
+  "var_5pct": -0.029461,
   "return_range": {
     "q10": -0.022502,
     "q50": 0.000166,
-    "q90": 0.024337
+    "q90": 0.024323
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 2457
     },
     "Medium": {
-      "mean": 0.000767,
-      "std": 0.01935,
-      "skew": 0.3216,
-      "kurt": 1.0679,
-      "var_1pct": -0.044409,
-      "var_5pct": -0.029482,
+      "mean": 0.000758,
+      "std": 0.019346,
+      "skew": 0.3222,
+      "kurt": 1.0684,
+      "var_1pct": -0.044399,
+      "var_5pct": -0.029461,
       "q10": -0.022502,
       "q50": 0.000166,
-      "q90": 0.024337,
-      "count": 2046
+      "q90": 0.024323,
+      "count": 2048
     },
     "High": {
       "mean": 0.001568,
@@ -66,7 +66,7 @@
       "High": 0.0008
     },
     "Medium": {
-      "Low": 0.024,
+      "Low": 0.0239,
       "Medium": 0.9643,
       "High": 0.0117
     },
