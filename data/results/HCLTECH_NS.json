@@ -3,23 +3,23 @@
   "name": "HCL Technologies",
   "category": "Stock",
   "sector": "IT",
-  "updated_at": "2026-12-02T18:14:28.825020+05:30",
-  "data_through": "2026-12-02",
+  "updated_at": "2026-12-04T22:08:02.707187+05:30",
+  "data_through": "2026-12-04",
   "regime": "Medium",
-  "entropy": 0.0313,
-  "stability": "Stable",
+  "entropy": 0.2695,
+  "stability": "Unstable",
   "transition_risk": {
-    "1d": 0.0097,
-    "3d": 0.0337,
-    "5d": 0.0634
+    "1d": 0.0119,
+    "3d": 0.0487,
+    "5d": 0.2449
   },
   "empirical_high_prob": 0.014,
-  "var_1pct": -0.044998,
-  "var_5pct": -0.028937,
+  "var_1pct": -0.044997,
+  "var_5pct": -0.028934,
   "return_range": {
-    "q10": -0.0217,
+    "q10": -0.021695,
     "q50": 0.000792,
-    "q90": 0.024005
+    "q90": 0.024066
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 2072
     },
     "Medium": {
-      "mean": 0.000843,
-      "std": 0.018295,
-      "skew": 0.0079,
-      "kurt": 0.7346,
-      "var_1pct": -0.044998,
-      "var_5pct": -0.028937,
-      "q10": -0.0217,
+      "mean": 0.000858,
+      "std": 0.018313,
+      "skew": 0.0117,
+      "kurt": 0.7312,
+      "var_1pct": -0.044997,
+      "var_5pct": -0.028934,
+      "q10": -0.021695,
       "q50": 0.000792,
-      "q90": 0.024005,
-      "count": 2006
+      "q90": 0.024066,
+      "count": 2008
     },
     "High": {
       "mean": 0.001326,
