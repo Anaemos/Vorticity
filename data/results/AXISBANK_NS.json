@@ -3,23 +3,23 @@
   "name": "Axis Bank",
   "category": "Stock",
   "sector": "Private Banking",
-  "updated_at": "2026-12-04T21:57:49.143726+05:30",
-  "data_through": "2026-12-04",
+  "updated_at": "2026-12-07T16:30:38.165125+05:30",
+  "data_through": "2026-12-07",
   "regime": "Medium",
-  "entropy": 0.0103,
+  "entropy": 0.0124,
   "stability": "Stable",
   "transition_risk": {
     "1d": 0.0049,
-    "3d": 0.0098,
-    "5d": 0.0113
+    "3d": 0.0103,
+    "5d": 0.0104
   },
   "empirical_high_prob": 0.0115,
-  "var_1pct": -0.0464,
-  "var_5pct": -0.031509,
+  "var_1pct": -0.046393,
+  "var_5pct": -0.031488,
   "return_range": {
-    "q10": -0.024084,
+    "q10": -0.024071,
     "q50": 0.000163,
-    "q90": 0.027136
+    "q90": 0.027129
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 2003
     },
     "Medium": {
-      "mean": 0.001017,
-      "std": 0.020565,
-      "skew": 0.1727,
-      "kurt": 0.7361,
-      "var_1pct": -0.0464,
-      "var_5pct": -0.031509,
-      "q10": -0.024084,
+      "mean": 0.00102,
+      "std": 0.02056,
+      "skew": 0.1723,
+      "kurt": 0.7375,
+      "var_1pct": -0.046393,
+      "var_5pct": -0.031488,
+      "q10": -0.024071,
       "q50": 0.000163,
-      "q90": 0.027136,
-      "count": 1999
+      "q90": 0.027129,
+      "count": 2000
     },
     "High": {
       "mean": 0.001388,

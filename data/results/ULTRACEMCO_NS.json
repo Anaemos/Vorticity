@@ -3,23 +3,23 @@
   "name": "UltraTech Cement",
   "category": "Stock",
   "sector": "Cement & Infrastructure",
-  "updated_at": "2026-12-04T22:03:54.986434+05:30",
-  "data_through": "2026-12-04",
-  "regime": "Low",
-  "entropy": 0.776,
+  "updated_at": "2026-12-07T16:30:38.716094+05:30",
+  "data_through": "2026-12-07",
+  "regime": "Medium",
+  "entropy": 0.7253,
   "stability": "Unstable",
   "transition_risk": {
-    "1d": 0.9987,
-    "3d": 0.9949,
-    "5d": 0.9809
+    "1d": 0.2097,
+    "3d": 0.3071,
+    "5d": 0.1068
   },
-  "empirical_high_prob": 0.0202,
-  "var_1pct": -0.036987,
-  "var_5pct": -0.024426,
+  "empirical_high_prob": 0.0,
+  "var_1pct": -0.030477,
+  "var_5pct": -0.020959,
   "return_range": {
-    "q10": -0.018483,
-    "q50": 0.000565,
-    "q90": 0.019817
+    "q10": -0.015599,
+    "q50": 0.000126,
+    "q90": 0.017954
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 1886
     },
     "Medium": {
-      "mean": 0.00047,
-      "std": 0.013496,
-      "skew": 0.1775,
-      "kurt": 0.6643,
-      "var_1pct": -0.030479,
-      "var_5pct": -0.020966,
-      "q10": -0.015601,
-      "q50": 0.000125,
-      "q90": 0.017956,
-      "count": 1886
+      "mean": 0.000479,
+      "std": 0.013497,
+      "skew": 0.1764,
+      "kurt": 0.6611,
+      "var_1pct": -0.030477,
+      "var_5pct": -0.020959,
+      "q10": -0.015599,
+      "q50": 0.000126,
+      "q90": 0.017954,
+      "count": 1887
     },
     "High": {
       "mean": 0.001633,
@@ -53,7 +53,7 @@
       "kurt": 2.1483,
       "var_1pct": -0.067069,
       "var_5pct": -0.042628,
-      "q10": -0.030687,
+      "q10": -0.030688,
       "q50": 0.001093,
       "q90": 0.033851,
       "count": 1619
@@ -62,8 +62,8 @@
   "transition_matrix": {
     "Low": {
       "Low": 0.0,
-      "Medium": 0.9798,
-      "High": 0.0202
+      "Medium": 0.9799,
+      "High": 0.0201
     },
     "Medium": {
       "Low": 1.0,

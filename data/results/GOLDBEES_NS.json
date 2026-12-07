@@ -3,23 +3,23 @@
   "name": "Nippon Gold BeES",
   "category": "ETF",
   "sector": "Gold",
-  "updated_at": "2026-12-04T21:55:42.488670+05:30",
-  "data_through": "2026-12-04",
+  "updated_at": "2026-12-07T16:30:36.096332+05:30",
+  "data_through": "2026-12-07",
   "regime": "High",
-  "entropy": 0.0004,
+  "entropy": 0.0,
   "stability": "Stable",
   "transition_risk": {
-    "1d": 0.999,
+    "1d": 0.9986,
     "3d": 0.9895,
-    "5d": 0.9905
+    "5d": 0.991
   },
-  "empirical_high_prob": 0.9723,
-  "var_1pct": -0.053633,
-  "var_5pct": -0.028066,
+  "empirical_high_prob": 0.9724,
+  "var_1pct": -0.053591,
+  "var_5pct": -0.028045,
   "return_range": {
-    "q10": -0.018329,
-    "q50": 0.000304,
-    "q90": 0.021963
+    "q10": -0.018325,
+    "q50": 0.000393,
+    "q90": 0.022116
   },
   "regime_stats": {
     "Low": {
@@ -47,16 +47,16 @@
       "count": 1876
     },
     "High": {
-      "mean": 0.000552,
-      "std": 0.018428,
-      "skew": -0.5737,
-      "kurt": 4.8151,
-      "var_1pct": -0.053633,
-      "var_5pct": -0.028066,
-      "q10": -0.018329,
-      "q50": 0.000304,
-      "q90": 0.021963,
-      "count": 651
+      "mean": 0.000604,
+      "std": 0.018462,
+      "skew": -0.5686,
+      "kurt": 4.77,
+      "var_1pct": -0.053591,
+      "var_5pct": -0.028045,
+      "q10": -0.018325,
+      "q50": 0.000393,
+      "q90": 0.022116,
+      "count": 652
     }
   },
   "transition_matrix": {
@@ -73,7 +73,7 @@
     "High": {
       "Low": 0.0077,
       "Medium": 0.02,
-      "High": 0.9723
+      "High": 0.9724
     }
   }
 }

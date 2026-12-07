@@ -3,23 +3,23 @@
   "name": "Nippon Nifty BeES",
   "category": "ETF",
   "sector": "Broad Market",
-  "updated_at": "2026-12-04T21:55:38.873485+05:30",
-  "data_through": "2026-12-04",
-  "regime": "Low",
-  "entropy": 0.2279,
+  "updated_at": "2026-12-07T16:30:35.591927+05:30",
+  "data_through": "2026-12-07",
+  "regime": "Medium",
+  "entropy": 0.2082,
   "stability": "Stable",
   "transition_risk": {
-    "1d": 0.9903,
-    "3d": 0.9893,
-    "5d": 0.9933
+    "1d": 0.0063,
+    "3d": 0.0254,
+    "5d": 0.0452
   },
-  "empirical_high_prob": 0.0022,
-  "var_1pct": -0.020635,
-  "var_5pct": -0.013732,
+  "empirical_high_prob": 0.0083,
+  "var_1pct": -0.019347,
+  "var_5pct": -0.012317,
   "return_range": {
-    "q10": -0.009895,
-    "q50": 0.00055,
-    "q90": 0.009155
+    "q10": -0.00925,
+    "q50": 0.000915,
+    "q90": 0.010091
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 1808
     },
     "Medium": {
-      "mean": 0.00078,
-      "std": 0.007917,
-      "skew": -0.0209,
-      "kurt": 0.9514,
-      "var_1pct": -0.019348,
-      "var_5pct": -0.012319,
-      "q10": -0.009253,
+      "mean": 0.000782,
+      "std": 0.007915,
+      "skew": -0.0216,
+      "kurt": 0.9529,
+      "var_1pct": -0.019347,
+      "var_5pct": -0.012317,
+      "q10": -0.00925,
       "q50": 0.000915,
-      "q90": 0.010092,
-      "count": 1809
+      "q90": 0.010091,
+      "count": 1810
     },
     "High": {
       "mean": 0.001212,
