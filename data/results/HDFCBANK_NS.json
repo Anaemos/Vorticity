@@ -3,23 +3,23 @@
   "name": "HDFC Bank",
   "category": "Stock",
   "sector": "Private Banking",
-  "updated_at": "2026-12-07T16:30:36.715019+05:30",
-  "data_through": "2026-12-07",
+  "updated_at": "2026-12-09T16:30:35.867115+05:30",
+  "data_through": "2026-12-09",
   "regime": "Medium",
-  "entropy": 0.0038,
+  "entropy": 0.0165,
   "stability": "Stable",
   "transition_risk": {
     "1d": 0.9974,
     "3d": 0.9975,
-    "5d": 0.9969
+    "5d": 0.9968
   },
-  "empirical_high_prob": 0.0063,
-  "var_1pct": -0.042211,
-  "var_5pct": -0.027086,
+  "empirical_high_prob": 0.0062,
+  "var_1pct": -0.042178,
+  "var_5pct": -0.027082,
   "return_range": {
-    "q10": -0.019752,
+    "q10": -0.019748,
     "q50": 0.0,
-    "q90": 0.024494
+    "q90": 0.024479
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 2843
     },
     "Medium": {
-      "mean": 0.001053,
-      "std": 0.017746,
-      "skew": 0.1963,
-      "kurt": 0.7896,
-      "var_1pct": -0.042211,
-      "var_5pct": -0.027086,
-      "q10": -0.019752,
+      "mean": 0.001051,
+      "std": 0.017737,
+      "skew": 0.1968,
+      "kurt": 0.7932,
+      "var_1pct": -0.042178,
+      "var_5pct": -0.027082,
+      "q10": -0.019748,
       "q50": 0.0,
-      "q90": 0.024494,
-      "count": 1920
+      "q90": 0.024479,
+      "count": 1922
     },
     "High": {
       "mean": 0.001198,
@@ -68,7 +68,7 @@
     "Medium": {
       "Low": 0.0193,
       "Medium": 0.9745,
-      "High": 0.0063
+      "High": 0.0062
     },
     "High": {
       "Low": 0.0,

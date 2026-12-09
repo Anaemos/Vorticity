@@ -3,23 +3,23 @@
   "name": "State Bank of India",
   "category": "Stock",
   "sector": "PSU Banking",
-  "updated_at": "2026-12-07T16:30:39.429890+05:30",
-  "data_through": "2026-12-07",
+  "updated_at": "2026-12-09T16:30:38.913774+05:30",
+  "data_through": "2026-12-09",
   "regime": "Medium",
-  "entropy": 0.1581,
+  "entropy": 0.2615,
   "stability": "Unstable",
   "transition_risk": {
     "1d": 0.008,
-    "3d": 0.0271,
-    "5d": 0.0418
+    "3d": 0.0239,
+    "5d": 0.0416
   },
   "empirical_high_prob": 0.0134,
-  "var_1pct": -0.048099,
-  "var_5pct": -0.033807,
+  "var_1pct": -0.048098,
+  "var_5pct": -0.033791,
   "return_range": {
     "q10": -0.023922,
     "q50": 0.000285,
-    "q90": 0.026201
+    "q90": 0.02617
   },
   "regime_stats": {
     "Low": {
@@ -36,15 +36,15 @@
     },
     "Medium": {
       "mean": 0.00072,
-      "std": 0.020205,
-      "skew": 0.0164,
-      "kurt": 0.6485,
-      "var_1pct": -0.048099,
-      "var_5pct": -0.033807,
+      "std": 0.020196,
+      "skew": 0.0163,
+      "kurt": 0.651,
+      "var_1pct": -0.048098,
+      "var_5pct": -0.033791,
       "q10": -0.023922,
       "q50": 0.000285,
-      "q90": 0.026201,
-      "count": 2164
+      "q90": 0.02617,
+      "count": 2166
     },
     "High": {
       "mean": 0.001499,

@@ -3,23 +3,23 @@
   "name": "InterGlobe Aviation (IndiGo)",
   "category": "Stock",
   "sector": "Aviation",
-  "updated_at": "2026-12-07T16:30:49.928271+05:30",
-  "data_through": "2026-12-07",
+  "updated_at": "2026-12-09T16:30:50.918378+05:30",
+  "data_through": "2026-12-09",
   "regime": "Medium",
-  "entropy": 0.1352,
+  "entropy": 0.1943,
   "stability": "Unstable",
   "transition_risk": {
-    "1d": 0.0048,
-    "3d": 0.9606,
-    "5d": 0.0206
+    "1d": 0.0046,
+    "3d": 0.014,
+    "5d": 0.0203
   },
   "empirical_high_prob": 0.018,
-  "var_1pct": -0.056448,
-  "var_5pct": -0.034774,
+  "var_1pct": -0.056388,
+  "var_5pct": -0.034767,
   "return_range": {
-    "q10": -0.024213,
+    "q10": -0.024181,
     "q50": 0.000223,
-    "q90": 0.025543
+    "q90": 0.025536
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 947
     },
     "Medium": {
-      "mean": 0.00029,
-      "std": 0.020623,
-      "skew": -0.0651,
-      "kurt": 1.5083,
-      "var_1pct": -0.056448,
-      "var_5pct": -0.034774,
-      "q10": -0.024213,
+      "mean": 0.000302,
+      "std": 0.020611,
+      "skew": -0.0663,
+      "kurt": 1.5113,
+      "var_1pct": -0.056388,
+      "var_5pct": -0.034767,
+      "q10": -0.024181,
       "q50": 0.000223,
-      "q90": 0.025543,
-      "count": 1113
+      "q90": 0.025536,
+      "count": 1115
     },
     "High": {
       "mean": 0.001367,
@@ -66,8 +66,8 @@
       "High": 0.0021
     },
     "Medium": {
-      "Low": 0.027,
-      "Medium": 0.955,
+      "Low": 0.0269,
+      "Medium": 0.9551,
       "High": 0.018
     },
     "High": {
