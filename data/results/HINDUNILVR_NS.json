@@ -3,23 +3,23 @@
   "name": "Hindustan Unilever",
   "category": "Stock",
   "sector": "FMCG",
-  "updated_at": "2026-12-09T16:30:42.496830+05:30",
-  "data_through": "2026-12-09",
+  "updated_at": "2026-12-11T23:04:04.781952+05:30",
+  "data_through": "2026-12-11",
   "regime": "High",
-  "entropy": 0.0108,
+  "entropy": 0.0155,
   "stability": "Stable",
   "transition_risk": {
-    "1d": 0.9838,
-    "3d": 0.9761,
+    "1d": 0.9913,
+    "3d": 0.9911,
     "5d": 0.986
   },
   "empirical_high_prob": 0.972,
-  "var_1pct": -0.055299,
-  "var_5pct": -0.033429,
+  "var_1pct": -0.055288,
+  "var_5pct": -0.033398,
   "return_range": {
-    "q10": -0.024128,
+    "q10": -0.024104,
     "q50": 0.0,
-    "q90": 0.029119
+    "q90": 0.029038
   },
   "regime_stats": {
     "Low": {
@@ -47,16 +47,16 @@
       "count": 2139
     },
     "High": {
-      "mean": 0.001573,
-      "std": 0.023656,
-      "skew": 0.6538,
-      "kurt": 3.7675,
-      "var_1pct": -0.055299,
-      "var_5pct": -0.033429,
-      "q10": -0.024128,
+      "mean": 0.001561,
+      "std": 0.023644,
+      "skew": 0.6554,
+      "kurt": 3.7745,
+      "var_1pct": -0.055288,
+      "var_5pct": -0.033398,
+      "q10": -0.024104,
       "q50": 0.0,
-      "q90": 0.029119,
-      "count": 1606
+      "q90": 0.029038,
+      "count": 1608
     }
   },
   "transition_matrix": {

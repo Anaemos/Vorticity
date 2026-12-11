@@ -3,23 +3,23 @@
   "name": "Sun Pharma",
   "category": "Stock",
   "sector": "Pharma",
-  "updated_at": "2026-12-09T16:30:45.092144+05:30",
-  "data_through": "2026-12-09",
+  "updated_at": "2026-12-11T23:04:06.591069+05:30",
+  "data_through": "2026-12-11",
   "regime": "Medium",
-  "entropy": 0.1842,
+  "entropy": 0.2879,
   "stability": "Unstable",
   "transition_risk": {
     "1d": 0.0077,
-    "3d": 0.0488,
+    "3d": 0.0342,
     "5d": 0.0759
   },
-  "empirical_high_prob": 0.0093,
-  "var_1pct": -0.042231,
-  "var_5pct": -0.026938,
+  "empirical_high_prob": 0.0092,
+  "var_1pct": -0.042222,
+  "var_5pct": -0.026925,
   "return_range": {
-    "q10": -0.020913,
+    "q10": -0.020907,
     "q50": 0.000402,
-    "q90": 0.023773
+    "q90": 0.023768
   },
   "regime_stats": {
     "Low": {
@@ -35,16 +35,16 @@
       "count": 2286
     },
     "Medium": {
-      "mean": 0.000981,
-      "std": 0.018043,
-      "skew": 0.2038,
-      "kurt": 0.7219,
-      "var_1pct": -0.042231,
-      "var_5pct": -0.026938,
-      "q10": -0.020913,
+      "mean": 0.000978,
+      "std": 0.018036,
+      "skew": 0.2042,
+      "kurt": 0.7242,
+      "var_1pct": -0.042222,
+      "var_5pct": -0.026925,
+      "q10": -0.020907,
       "q50": 0.000402,
-      "q90": 0.023773,
-      "count": 2163
+      "q90": 0.023768,
+      "count": 2165
     },
     "High": {
       "mean": 0.000566,
@@ -68,7 +68,7 @@
     "Medium": {
       "Low": 0.0213,
       "Medium": 0.9695,
-      "High": 0.0093
+      "High": 0.0092
     },
     "High": {
       "Low": 0.0032,

@@ -3,36 +3,36 @@
   "name": "Asian Paints",
   "category": "Stock",
   "sector": "Consumer Discretionary",
-  "updated_at": "2026-12-09T16:30:44.064073+05:30",
-  "data_through": "2026-12-09",
+  "updated_at": "2026-12-11T23:04:06.011576+05:30",
+  "data_through": "2026-12-11",
   "regime": "Low",
-  "entropy": 0.6723,
+  "entropy": 0.1401,
   "stability": "Unstable",
   "transition_risk": {
-    "1d": 0.99,
+    "1d": 0.9894,
     "3d": 0.9908,
-    "5d": 0.9849
+    "5d": 0.9837
   },
-  "empirical_high_prob": 0.0021,
+  "empirical_high_prob": 0.002,
   "var_1pct": -0.027992,
-  "var_5pct": -0.017982,
+  "var_5pct": -0.017981,
   "return_range": {
     "q10": -0.012855,
     "q50": 0.000488,
-    "q90": 0.015407
+    "q90": 0.01544
   },
   "regime_stats": {
     "Low": {
-      "mean": 0.000792,
+      "mean": 0.000798,
       "std": 0.011531,
-      "skew": 0.0972,
-      "kurt": 0.7635,
+      "skew": 0.0968,
+      "kurt": 0.7618,
       "var_1pct": -0.027992,
-      "var_5pct": -0.017982,
+      "var_5pct": -0.017981,
       "q10": -0.012855,
       "q50": 0.000488,
-      "q90": 0.015407,
-      "count": 2439
+      "q90": 0.01544,
+      "count": 2441
     },
     "Medium": {
       "mean": 0.001336,
@@ -55,15 +55,15 @@
       "var_5pct": -0.040196,
       "q10": -0.028295,
       "q50": 0.0,
-      "q90": 0.032225,
+      "q90": 0.032224,
       "count": 1006
     }
   },
   "transition_matrix": {
     "Low": {
-      "Low": 0.9692,
+      "Low": 0.9693,
       "Medium": 0.0287,
-      "High": 0.0021
+      "High": 0.002
     },
     "Medium": {
       "Low": 0.0369,
